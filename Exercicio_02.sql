@@ -116,7 +116,7 @@ WHERE id_funcionario = 1;
 -- =====================================================
 
 DELETE FROM tb_funcionario
-WHERE id_funcionario = 20;
+WHERE id_funcionario = 10;
 
 -- Conferindo a exclusão
 
